@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use DEGAUSS code, methodology, or empirical results in your research, please cite it as below."
+title: "DEGAUSS: Ferromagnetic Alignment Hysteresis, Pure-KV Exchange Memory, and RoPE-Equivariant KV-Subspace Demagnetization in Autoregressive Language Models"
+type: software
+version: "1.0.0"
+date-released: "2026-12-07"
+license: Apache-2.0
+repository-code: "https://github.com/M1Vj/degauss"
+url: "https://github.com/M1Vj/degauss"
+authors:
+  - family-names: "Mabansag"
+    given-names: "Vj Formaran"
+    alias: "M1Vj"
+    orcid: "https://orcid.org/0009-0003-3716-3129"
+    affiliation: "Visayas State University, Department of Computer Science and Technology"
+keywords:
+  - large-language-models
+  - alignment
+  - hysteresis
+  - kv-cache
+  - rope-equivariance
+  - mechanistic-interpretability

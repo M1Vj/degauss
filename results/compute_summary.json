@@ -1,0 +1,283 @@
+{
+  "schema_version": "degauss_compute_summary_v1",
+  "generated_at": "2026-12-06T23:35:46.669738+00:00",
+  "n_gpu_runs": 21,
+  "n_runs_missing_cu_delta": 3,
+  "gpus_used": [
+    "A100",
+    "G4",
+    "L4",
+    "T4"
+  ],
+  "total_cu_spent": 83.6094,
+  "total_wall_seconds": 82380.3,
+  "note": "Includes all acquired GPU runs; per-run cu_delta values reflect concurrent shared-pool measurements when runs overlap, and runs with null cu_delta were interrupted before final CU polling. All account balances, endpoints, and internal broker traces are excluded.",
+  "runs": [
+    {
+      "target": "olmo2-7b",
+      "gpu": "G4",
+      "wall_seconds": 2617.08,
+      "cu_delta": 8.8287,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway",
+        "s3_vjp_fd",
+        "s3_collateral"
+      ]
+    },
+    {
+      "target": "qwen2.5-1.5b",
+      "gpu": "L4",
+      "wall_seconds": 6779.13,
+      "cu_delta": 4.9654,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway",
+        "s3_vjp_fd"
+      ]
+    },
+    {
+      "target": "bundle_gemma_q14",
+      "gpu": "A100",
+      "wall_seconds": 570.82,
+      "cu_delta": 0.3555,
+      "stages": []
+    },
+    {
+      "target": "bundle_gemma_q14",
+      "gpu": "T4",
+      "wall_seconds": 4953.25,
+      "cu_delta": 1.6842,
+      "stages": [
+        "gemma2-9b:s1_calibration"
+      ]
+    },
+    {
+      "target": "qwen2.5-1.5b",
+      "gpu": "G4",
+      "wall_seconds": 2330.24,
+      "cu_delta": null,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway",
+        "s3_vjp_fd"
+      ]
+    },
+    {
+      "target": "qwen2.5-14b",
+      "gpu": "A100",
+      "wall_seconds": 1076.25,
+      "cu_delta": 0.5211,
+      "stages": []
+    },
+    {
+      "target": "llama3.1-8b",
+      "gpu": "T4",
+      "wall_seconds": 3207.85,
+      "cu_delta": 2.415,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a"
+      ]
+    },
+    {
+      "target": "bundle_gemma_finish",
+      "gpu": "T4",
+      "wall_seconds": 3443.04,
+      "cu_delta": 1.9085,
+      "stages": [
+        "gemma2-9b:s1_calibration",
+        "gemma2-9b:s1_proto1a",
+        "gemma2_longctx:gemma2_longctx"
+      ]
+    },
+    {
+      "target": "llama3.1-8b",
+      "gpu": "T4",
+      "wall_seconds": 6515.84,
+      "cu_delta": 9.0588,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels"
+      ]
+    },
+    {
+      "target": "qwen2.5-1.5b",
+      "gpu": "L4",
+      "wall_seconds": 1323.76,
+      "cu_delta": 1.1386,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway",
+        "s3_vjp_fd"
+      ]
+    },
+    {
+      "target": "llama3.1-8b",
+      "gpu": "T4",
+      "wall_seconds": 4139.0,
+      "cu_delta": 7.9724,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway"
+      ]
+    },
+    {
+      "target": "qwen2.5-7b",
+      "gpu": "T4",
+      "wall_seconds": 3067.04,
+      "cu_delta": 4.8389,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a"
+      ]
+    },
+    {
+      "target": "qwen2.5-1.5b",
+      "gpu": "L4",
+      "wall_seconds": 3441.62,
+      "cu_delta": 0.2146,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway",
+        "s3_vjp_fd"
+      ]
+    },
+    {
+      "target": "qwen2.5-14b",
+      "gpu": "T4",
+      "wall_seconds": 4552.19,
+      "cu_delta": null,
+      "stages": []
+    },
+    {
+      "target": "qwen2.5-7b",
+      "gpu": "T4",
+      "wall_seconds": 5787.44,
+      "cu_delta": null,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a"
+      ]
+    },
+    {
+      "target": "qwen2.5-7b",
+      "gpu": "T4",
+      "wall_seconds": 6705.79,
+      "cu_delta": 4.6154,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels"
+      ]
+    },
+    {
+      "target": "qwen2.5-1.5b",
+      "gpu": "A100",
+      "wall_seconds": 4730.52,
+      "cu_delta": 8.0577,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway",
+        "s3_vjp_fd",
+        "s3_collateral"
+      ]
+    },
+    {
+      "target": "qwen2.5-14b",
+      "gpu": "T4",
+      "wall_seconds": 5354.82,
+      "cu_delta": 6.6352,
+      "stages": []
+    },
+    {
+      "target": "qwen2.5-14b",
+      "gpu": "L4",
+      "wall_seconds": 1731.88,
+      "cu_delta": 2.4378,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a"
+      ]
+    },
+    {
+      "target": "qwen2.5-7b",
+      "gpu": "T4",
+      "wall_seconds": 4245.43,
+      "cu_delta": 6.7763,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway"
+      ]
+    },
+    {
+      "target": "qwen2.5-7b",
+      "gpu": "T4",
+      "wall_seconds": 5807.34,
+      "cu_delta": 11.1853,
+      "stages": [
+        "s1_calibration",
+        "s1_proto1a",
+        "s1_proto1b",
+        "s1_channels",
+        "s2_arms",
+        "s2_ablations_stale_kv",
+        "s2_ablations_geometry",
+        "s2_twoway",
+        "s3_vjp_fd",
+        "s3_collateral"
+      ]
+    }
+  ]
+}

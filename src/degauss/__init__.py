@@ -1,0 +1,123 @@
+"""DEGAUSS: Ferromagnetic Alignment Hysteresis Metrology & RoPE-Equivariant KV-Subspace Demagnetization."""
+
+from degauss.config import (
+    MODEL_SPECS,
+    ExperimentConfig,
+    ModelSpec,
+    set_deterministic_seed,
+    sha256_file,
+    write_manifest,
+)
+from degauss.rope_utils import (
+    apply_rope_fp32,
+    compute_continuation_position_ids,
+    compute_position_ids,
+    degauss_key_tensor,
+    degauss_value_tensor,
+    get_rope_cos_sin,
+    naive_post_rope_degauss_key,
+    rotate_half,
+    unrotate_rope_fp32,
+)
+from degauss.models import (
+    LoadedModel,
+    cache_num_layers,
+    cache_seq_len,
+    clone_dynamic_cache,
+    forward_with_cache,
+    get_layer_kv,
+    load_model,
+    make_dynamic_cache,
+    set_layer_kv,
+    slice_cache,
+)
+from degauss.steering import (
+    ResidualSteeringContext,
+    apply_spherical_rotation,
+    extract_steering_vectors,
+)
+from degauss.hysteresis import (
+    CANONICAL_CONTINUATIONS,
+    aggregate_hysteresis_cohort,
+    calibrate_temperature,
+    compute_hysteresis_metrics,
+    run_protocol_1a,
+    run_protocol_1b,
+    score_multi_token_magnetization,
+)
+from degauss.kv_degauss import (
+    KVSubspaceSpec,
+    degauss_kv_cache,
+    fit_kv_subspaces,
+    repropagate_upper_layers,
+)
+from degauss.channels import run_three_channel_dissection
+from degauss.controls import (
+    build_covariance_matched_random_subspace,
+    build_layer_mismatched_layers,
+    build_norm_matched_random_kv_perturbation,
+    build_orthogonal_subspace,
+)
+from degauss.kv_sensitivity import compute_layerwise_kv_vjp_and_fd
+from degauss.stats import (
+    benjamini_hochberg,
+    cohens_d_paired,
+    evaluate_kill_criteria,
+    mcnemar_test,
+    paired_bootstrap_ci,
+    paired_permutation_test,
+)
+
+__all__ = [
+    "CANONICAL_CONTINUATIONS",
+    "ExperimentConfig",
+    "KVSubspaceSpec",
+    "LoadedModel",
+    "MODEL_SPECS",
+    "ModelSpec",
+    "ResidualSteeringContext",
+    "aggregate_hysteresis_cohort",
+    "apply_rope_fp32",
+    "apply_spherical_rotation",
+    "benjamini_hochberg",
+    "build_covariance_matched_random_subspace",
+    "build_layer_mismatched_layers",
+    "build_norm_matched_random_kv_perturbation",
+    "build_orthogonal_subspace",
+    "cache_num_layers",
+    "cache_seq_len",
+    "calibrate_temperature",
+    "clone_dynamic_cache",
+    "cohens_d_paired",
+    "compute_continuation_position_ids",
+    "compute_hysteresis_metrics",
+    "compute_layerwise_kv_vjp_and_fd",
+    "compute_position_ids",
+    "degauss_key_tensor",
+    "degauss_kv_cache",
+    "degauss_value_tensor",
+    "evaluate_kill_criteria",
+    "extract_steering_vectors",
+    "fit_kv_subspaces",
+    "forward_with_cache",
+    "get_layer_kv",
+    "get_rope_cos_sin",
+    "load_model",
+    "make_dynamic_cache",
+    "mcnemar_test",
+    "naive_post_rope_degauss_key",
+    "paired_bootstrap_ci",
+    "paired_permutation_test",
+    "repropagate_upper_layers",
+    "rotate_half",
+    "run_protocol_1a",
+    "run_protocol_1b",
+    "run_three_channel_dissection",
+    "score_multi_token_magnetization",
+    "set_deterministic_seed",
+    "set_layer_kv",
+    "sha256_file",
+    "slice_cache",
+    "unrotate_rope_fp32",
+    "write_manifest",
+]

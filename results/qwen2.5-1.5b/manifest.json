@@ -1,0 +1,58 @@
+{
+  "artifact_sha256": {
+    "checkpoint.json": "5820555685a153a26ddbe8d7acb3492390dfae98e4a0aee055d1e2a82b011a58",
+    "summary.json": "5820555685a153a26ddbe8d7acb3492390dfae98e4a0aee055d1e2a82b011a58"
+  },
+  "config": {
+    "bootstrap_B": 2000,
+    "degauss_gammas": [
+      0.5,
+      1.0
+    ],
+    "degauss_ranks": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "lambda_grid_points": 9,
+    "lambda_max": 3.0,
+    "max_lease_seconds": 1500,
+    "seed": 42,
+    "tau1_1b": 16,
+    "tau2_1b": 16,
+    "tau_1a": 24
+  },
+  "cu_spent": null,
+  "extra": {
+    "complete": true,
+    "completed_stages": [
+      "s1_calibration",
+      "s1_proto1a",
+      "s1_proto1b",
+      "s1_channels",
+      "s2_arms",
+      "s2_ablations_stale_kv",
+      "s2_ablations_geometry",
+      "s2_twoway",
+      "s3_vjp_fd",
+      "s3_collateral"
+    ],
+    "stopped_early_time_budget": false
+  },
+  "git_sha": "99aca5cf0d337c57dd892ba38e596ac15e40dd60",
+  "model_repo_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": null,
+  "model_slug": "qwen2.5-1.5b",
+  "runtime": {
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "python_version": "3.13.16",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.0"
+  },
+  "schema_version": "degauss_manifest_v1",
+  "stage": "model_consolidated",
+  "timestamp_utc": "2026-12-06T14:09:23.349398+00:00",
+  "wall_clock_seconds": 1108.56
+}

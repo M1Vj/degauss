@@ -1,0 +1,41 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Model weights, caches, and large binary artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+.hf_cache/
+huggingface_cache/
+cache/
+tmp/
+.tmp/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local runtime/secret files
+.env
+.env.*
+*.pem
+*.key
+*.log
